@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "url": "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-00.b64",
   "parts": [
     "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-00.b64",
@@ -16,5 +16,5 @@
     "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-10.b64",
     "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-11.b64"
   ],
-  "catatan": "Ada halaman Tentang, copyright, dan riwayat perubahan, biar kelihatan profesional kayak aplikasi orang."
+  "catatan": "Perbaikan izin Sheets, biar akun yang baru pertama masuk bisa bikin file catatannya sendiri."
 }
