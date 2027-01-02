@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "1.10",
   "url": "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-00.b64",
   "parts": [
     "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-00.b64",
@@ -16,5 +16,5 @@
     "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-10.b64",
     "https://raw.githubusercontent.com/Guntfk/cengcelengan/main/part-11.b64"
   ],
-  "catatan": "Kartu emas geser per dompet, saldo tiap bank terpisah tidak digabung."
+  "catatan": "Dana keluar merah menyala. Catat langsung manual, pilihan cepat scan struk split bill transfer dihapus."
 }
